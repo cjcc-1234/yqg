@@ -7,7 +7,7 @@
 <meta name="description" content="送你一棵会发光的 3D 粒子圣诞树，点开查看藏在星海里的专属记忆合照 ✨">
 <meta property="og:title" content="Merry Christmas! · 专属粒子圣诞树">
 <meta property="og:description" content="点开查看藏在星海里的专属记忆合照与浪漫彩蛋 ✨">
-<title>圣诞节快乐</title>
+<title>元旦快乐</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
 <style>
@@ -95,7 +95,7 @@ background:linear-gradient(135deg,#ffe29a 0%,#f5b952 100%);box-shadow:0 8px 24px
 <body>
 <canvas id="gl"></canvas>
 <canvas id="snow"></canvas>
-<div id="title" translate="no" class="notranslate cjk">庆国 圣诞节快乐</div>
+<div id="title" translate="no" class="notranslate cjk">庆国 元旦快乐</div>
 <div id="ui2">
   <button id="bFly" aria-label="butterfly"><svg viewBox="0 0 24 24"><path d="M12 7v13"/><path d="M12 9C10 4 4 3 3.5 6.5S7 13 12 12.5"/><path d="M12 9c2-5 8-6 8.5-2.5S17 13 12 12.5"/><path d="M12 12.5c-3 .5-6 2.5-5 5s4 .5 5-2.5"/><path d="M12 12.5c3 .5 6 2.5 5 5s-4 .5-5-2.5"/><path d="M11 5.5 9.5 3M13 5.5 14.5 3"/></svg></button>
   <button id="bSnow" aria-label="snow"><svg viewBox="0 0 24 24"><path d="M12 2v20M3.3 7l17.4 10M3.3 17 20.7 7"/><path d="M9.5 3.5 12 6l2.5-2.5M9.5 20.5 12 18l2.5 2.5M3.6 10.4l3.4-.9-.9-3.4M20.4 13.6l-3.4.9.9 3.4M6.1 17.9l.9-3.4-3.4-.9M17.9 6.1l-.9 3.4 3.4.9"/></svg></button>
@@ -1000,7 +1000,7 @@ $('#bMusic').addEventListener('click',()=>Music.toggle());
 // 2) 前端仍在 GitHub Pages、仅把 worker/ 部署到 Cloudflare 时，填入你的 Worker 域名（末尾不带 /），
 //    例如：const SHARE_API = 'https://tree-share.yourdomain.com';
 const SHARE_API='https://ai-christmas-tree-share.aikofi.workers.dev';
-const DEFAULT_GREETING='庆国 圣诞节快乐';
+const DEFAULT_GREETING='庆国 元旦快乐';
 const THEME_NAMES=['冷杉绿','玫瑰粉','薰衣草紫','冰雪白','香槟金','冰川蓝','流动七彩'];
 const MAGIC_HDR=new Uint8Array([0x58,0x54,0x30,0x31]); // "XT01"
 let customGreeting='', isSharedView=false, draftTimer=null, toastTimer=null;
